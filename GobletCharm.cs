@@ -1,4 +1,5 @@
 using CharmCore.Api;
+using CharmGoblet.Domain;
 
 namespace CharmGoblet
 {
@@ -16,6 +17,8 @@ namespace CharmGoblet
 			HealPercentOfMaxHealth = AddSetting("HealPercentOfMaxHealth", 100f, 0f, 100f, "Share of each player's maximum health restored at FULL charge when an extraction point completes (100 = all of it). A partly charged chalice restores that share in proportion to its charge. 0 turns the healing off. The result is rounded to a whole number of health points, never below 1.");
 			RadiusMeters = AddSetting("RadiusMeters", 10f, 1f, 50f, "Distance in metres around the Goblet carrier within which other players are healed too. The carrier is always healed.");
 		}
+
+		public override string? Description => HealingChaliceText.Describe(HealPercentOfMaxHealth.Value, RadiusMeters.Value);
 
 		/// <summary>Percent of max health restored per chalice per extraction (0 to 100).</summary>
 		internal CharmSetting HealPercentOfMaxHealth { get; }

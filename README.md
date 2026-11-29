@@ -11,6 +11,8 @@ Healing Chalice: the Goblet charges slowly while it stays in a pocket, and when 
 3. After healing, the Goblet starts charging again from zero.
 4. Take the valuable out of the pocket and the power stops, but the charge is kept for whoever stores it next.
 
+Not sure what it does? Hold the Goblet and a short description appears at the bottom of the screen.
+
 ## Features
 
 - **Healing Chalice:** carry the Goblet for a while, finish an extraction, and the whole group near you gets back health. It cannot be pocketed at the last second: a Goblet that has never been charged heals little, one that spent time in pockets heals everything. If several players carry a Goblet, each one heals separately, so the healing stacks.

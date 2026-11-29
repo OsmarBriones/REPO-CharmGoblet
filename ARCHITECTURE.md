@@ -60,6 +60,10 @@ Provided by CharmCore: the `Debug.DebugMode` setting (off by default) places the
 - Unverified: `HealOtherRPC` from the host to a remote target in a real lobby, and the heal effect shown to the target.
 - Unverified: that avatar positions on the host are current for remote players.
 
+## Held description
+
+`GobletCharm.Description` returns `Domain/HealingChaliceText.Describe`; CharmCore shows it while the valuable is held. Needs a CharmCore build that has `Charm.Description`.
+
 ## Runtime hygiene
 Checked against `RepoKit/references/runtime-hygiene.md`:
 1. Lifetime of references: fixed. The only remembered state is the duplicate-completion memory (`lastCount`, `lastTime`; plain numbers, no game objects). `GobletCharm` now overrides `OnLevelEnded` and calls `HealingChalice.Reset()`, so it cannot suppress an extraction in the next level. The per-extraction `Dictionary<PlayerAvatar,int>` is a local and is dropped when the call ends.
