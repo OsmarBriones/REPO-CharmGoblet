@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.0.0] - 2026-12-02
 
 ### Added
 - Healing Chalice: the Goblet charges while it stays in your pocket (about four minutes for a full charge), and when an extraction point completes it heals you and nearby allies in proportion to that charge, up to all of your health.
