@@ -4,12 +4,18 @@ Healing Chalice: the Goblet charges slowly while it stays in a pocket, and when 
 
 > **Everyone in the lobby must install this mod, together with Pockets and CharmCore.** The power changes what your own character can do and its state shows on your inventory slot, so friends without the mods would see an empty slot and be unable to use the pocket.
 
+## Preview
+
+![Gameplay Preview](https://raw.githubusercontent.com/OsmarBriones/REPO-CharmGoblet/master/assets/preview.gif)
+
+*The waiting time is fast-forwarded. Recorded with healing set to 30%; by default a fully charged Goblet restores up to 100%.*
+
 ## How to Use
 
 1. Find the **Goblet** valuable and store it in a free inventory slot with [Pockets](https://thunderstore.io/c/repo/p/OsmarBriones/Pockets/) (grab it, press the slot key).
 2. Keep it there. It **charges slowly** while it stays in a pocket (about four minutes for a full charge by default, roughly what a team takes to gather the loot for an extraction point). The charge belongs to the Goblet: if you take it out it keeps what it had (it just stops charging), and if another player stores it, it continues from where it was. The slot shows the charge as a percentage, with a veil that lifts as it fills. When an extraction point completes, you and every teammate within about 10 metres recover health in proportion to the charge: at 100% all of their health, at 50% half of their maximum health, and so on. Players who are dead are not revived, and players already at full health are not affected.
 3. After healing, the Goblet starts charging again from zero.
-4. Take the valuable out of the pocket and the power stops, but the charge is kept for whoever stores it next.
+4. Take the Goblet out of the pocket and the power stops, but the charge is kept for whoever stores it next.
 
 Not sure what it does? Hold the Goblet and a short description appears at the bottom of the screen.
 
